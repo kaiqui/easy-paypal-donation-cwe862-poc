@@ -110,3 +110,21 @@ Reported to Wordfence Intelligence (CVE request route). This repository
 exists to let the triage team reproduce the issue without trusting a written
 description alone. Please do not use this against any site you do not own
 or have explicit authorization to test.
+
+## Recording
+
+`demo.cast` in this repo is an [asciicast](https://asciinema.org/) terminal
+recording of a full, successful run of `reproduce.sh` (fresh containers,
+real plugin download, real Subscriber login, real attack, real before/after
+state) — about 57 seconds. To watch it:
+
+```bash
+pip install --user asciinema   # or: brew install asciinema
+asciinema play demo.cast
+```
+
+or upload it for a shareable link:
+
+```bash
+asciinema upload demo.cast
+```
